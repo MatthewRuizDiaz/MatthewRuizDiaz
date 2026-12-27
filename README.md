@@ -10,9 +10,9 @@ I built sprlookup, a web app that helps you find the right person to contact and
 
 <a href="https://sprlookup.com"><img src="https://raw.githubusercontent.com/MatthewRuizDiaz/MatthewRuizDiaz/main/assets/landing.jpg" width="100%" alt="The sprlookup landing page"></a>
 
-<a href="https://sprlookup.com"><img src="https://raw.githubusercontent.com/MatthewRuizDiaz/MatthewRuizDiaz/main/assets/search.gif" width="100%" alt="A sprlookup search: a company, a reason, ranked people and a verified work email"></a>
+<a href="https://sprlookup.com"><img src="https://raw.githubusercontent.com/MatthewRuizDiaz/MatthewRuizDiaz/main/assets/search.gif" width="100%" alt="A sprlookup search: a description, a company, its people and a verified work email"></a>
 
-Paste a job link, a company or a name and it shows who to contact, their work email and a short background. Paid lookups run under hard spending limits, emails carry an honest status, and anyone can remove themselves.
+Search for a company, a person, or a role like *designers at Linear*. It shows who works there, their work email and a short background, and keeps track of who you have contacted. Paid lookups run under hard spending limits, emails carry an honest status, and anyone can remove themselves.
 
 **Built with** TypeScript, Cloudflare Workers, D1, KV, Workers AI and WebGL.
 
